@@ -4,4 +4,3 @@
 .panel .w-data-table-footer { flex-wrap: wrap; }
 .hint { margin: 0; color: var(--w-text-subtle); }
 .panel w-data-table input { accent-color: var(--w-primary); }
-.panel w-data-table tr.selected { background: #fbe9dc; }
