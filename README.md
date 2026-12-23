@@ -9,6 +9,15 @@ It is a small example of an app on two frameworks: [KYCKR](https://github.com/d3
 
 The first version of this project ran on AWS Lambda with DynamoDB. It is in the git history, up to commit `ffd8992`.
 
+## State
+
+GURU is an example app. It is not ready for a public network.
+
+- It runs on your own computer and it has no sign-in.
+- It needs tools that you build from the `develop` branch of KWYCKR, KYCKR and YCKR.
+- The tests run on your computer. The workflow on GitHub only checks the DuVay files.
+- It is tested on macOS. It is not tested on Linux or Windows.
+
 ## Install
 
 You need:
