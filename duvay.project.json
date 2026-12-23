@@ -1,0 +1,26 @@
+{
+  "prefix": "guru",
+  "duvay": {
+    "release": "26.46.03",
+    "commit": "47def2046ad2d14c15d9bd8275fc70df23341ba1",
+    "checksum": "sha256:276ff64e14e8d266e2490d94cc4a10e42b533f1cd67f165d7db7246b197e8fc2"
+  },
+  "components": [],
+  "copied": [
+    {
+      "tag": "w-alert",
+      "folder": "ui/w-alert",
+      "defines": [
+        "w-alert"
+      ],
+      "needs": [],
+      "source": {
+        "release": "26.46.03",
+        "commit": "47def2046ad2d14c15d9bd8275fc70df23341ba1",
+        "file": "src/components/alert.js"
+      },
+      "checksum": "sha256:7a71556231e85d035e74e82809d2b363b8331519a24ec57c53b945e65234633d",
+      "notes": []
+    }
+  ]
+}

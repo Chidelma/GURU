@@ -1,0 +1,7 @@
+/* DuVay — full framework with the brand style, and no OS skin.
+ *
+ * For a build that always uses `w-style="brand"`: the DuVay look, the same on
+ * every system. It is the framework plus the unskinned baseline, with no OS skin file. Set `w-style="brand"` and `w-os=""` on <html>.
+ */
+@import "./duvay.css";
+@import "./platforms/web.css";

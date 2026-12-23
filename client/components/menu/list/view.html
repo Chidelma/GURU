@@ -1,0 +1,8 @@
+<section class="panel" aria-labelledby="list-title">
+  <h2 id="list-title">On the menu</h2>
+  <p class="hint">Choose a row to change or delete the item.</p>
+  <w-data-table aria-label="Menu" item-value="id" show-select select-strategy="single" hover mobile-breakpoint="560"
+    no-data-text="The menu is empty. Add the first item."
+    headers='[{"title":"Name","key":"productName"},{"title":"Category","key":"category"},{"title":"Price","key":"price","align":"end"},{"title":"For sale","key":"sale"}]'
+    :items="menu.rows" :selected="menu.selected" on:update:selected="menu.choose($event)"></w-data-table>
+</section>

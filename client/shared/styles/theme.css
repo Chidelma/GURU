@@ -1,0 +1,3 @@
+:root { --w-primary: #9a3f12; --w-on-primary: #ffffff; --w-surface: #ffffff; --w-text: #2a1a12; --w-text-subtle: #6b5648; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--w-text); background: #f4eee8; font-family: var(--w-font-family); }

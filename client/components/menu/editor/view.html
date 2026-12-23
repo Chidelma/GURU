@@ -1,0 +1,33 @@
+<section class="panel" aria-labelledby="editor-title">
+  <logic :if="menu.selected.length">
+    <h2 id="editor-title">Change the item</h2>
+  </logic>
+  <logic else>
+    <h2 id="editor-title">Add an item</h2>
+  </logic>
+  <div aria-live="polite">
+    <logic :if="menu.problem">
+      <w-alert type="error" variant="tonal" title="This did not work" :text="menu.problem"></w-alert>
+    </logic>
+    <logic :else-if="menu.notice">
+      <w-alert type="success" variant="tonal" :text="menu.notice"></w-alert>
+    </logic>
+  </div>
+  <w-text-field label="Name" name="productName" maxlength="120" :value="menu.draft.productName" on:change="menu.write($event)"></w-text-field>
+  <w-text-field label="Category" name="category" maxlength="60" :value="menu.draft.category" on:change="menu.write($event)"></w-text-field>
+  <w-text-field label="Price" name="price" type="number" inputmode="decimal" min="0.01" max="100000" step="0.01" :value="menu.draft.price" on:change="menu.write($event)"></w-text-field>
+  <w-textarea label="Description" name="description" rows="3" maxlength="1000" :value="menu.draft.description" on:change="menu.write($event)"></w-textarea>
+  <w-switch label="For sale" name="isAvailable" :checked="menu.draft.isAvailable" on:change="menu.writeSale($event)"></w-switch>
+  <logic :if="menu.selected.length">
+    <div class="actions">
+      <w-btn variant="filled" size="lg" text="Save changes" on:click="menu.change()"></w-btn>
+      <w-btn variant="outlined" size="lg" text="Cancel" on:click="menu.clear()"></w-btn>
+      <w-alert-dialog title="Delete this item?" description="You cannot undo this." action="Delete" cancel="Keep it" destructive on:close="menu.remove($event)"></w-alert-dialog>
+    </div>
+  </logic>
+  <logic else>
+    <div class="actions">
+      <w-btn variant="filled" size="lg" text="Add to the menu" on:click="menu.add()"></w-btn>
+    </div>
+  </logic>
+</section>
