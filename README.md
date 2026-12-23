@@ -47,6 +47,8 @@ bun run start
 Open <http://127.0.0.1:8080>. The first start makes the file `data/menu.db`. Your menu stays there after a restart.
 
 > **There is no sign-in.** Everyone who can reach the server can change the menu. The server listens only on your own computer (`127.0.0.1`). Add a sign-in before you open it to a network.
+>
+> A page of another website cannot change the menu in your browser. KYCKR and KWYCKR refuse such a request with `403`.
 
 ## Use the API
 
@@ -81,6 +83,7 @@ An error answer has a `code` and a `message`.
 | Status | When |
 | --- | --- |
 | `400` | a value is missing or wrong, a field is not known, or the body is not JSON |
+| `403` | the request comes from another website, or uses another host name |
 | `404` | there is no item with this id |
 | `413` | the body is larger than 64 KiB |
 | `500` | the server failed, for example because the database file is damaged |
